@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- E1.html
+     Author:  your name
+     Purpose: an accessible library page -->
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 1: Library</title>
+  <style>
+    /* Styles use classes, so they survive your changes */
+    body { font-family: system-ui, sans-serif; margin: 0; }
+    .top { background: #0f172a; color: white; padding: 12px 16px; }
+    .top a { color: white; margin-right: 12px; }
+    .title { font-size: 26px; font-weight: 800; margin: 0 0 6px; }
+    .content { padding: 16px; max-width: 60ch; }
+    .sub { font-size: 19px; font-weight: 800; margin: 18px 0 6px; }
+    .content img { max-width: 100%; height: auto; border-radius: 10px; }
+    .renew { display: inline-block; background: #0e7490; color: white; font: inherit; font-weight: 700; padding: 10px 16px; border: 0; border-radius: 8px; }
+    .bottom { padding: 12px 16px; color: #475569; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <!-- Library page -->
+  <div class="top">
+    <div class="title">College Library</div>
+    <div class="menu"><a href="#">Search</a><a href="#">My loans</a><a href="#">Help</a></div>
+  </div>
+  <div class="content">
+    <div class="sub">Opening hours</div>
+    <p>Monday to Friday, 8am to 10pm. Weekends, 10am to 6pm.</p>
+    <img src="harbour.svg" width="1200" height="800">
+    <div class="sub">Your loans</div>
+    <p>You have two books due on Friday. For the full loans policy, <a href="#">click here</a>.</p>
+    <div class="renew" onclick="renew()">Renew</div>
+  </div>
+  <div class="bottom">© College Library</div>
+</body>
+</html>

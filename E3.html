@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- E3.html
+     Author:  your name
+     Purpose: form validation with regex patterns -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 3: Replacement student card</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; }
+    .field { display: grid; gap: 6px; margin-bottom: 14px; max-width: 340px; }
+    label { font-weight: 700; }
+    input { font: inherit; min-height: 44px; padding: 8px; border: 2px solid #64748b; border-radius: 8px; }
+    .error { margin: 0; color: #b91c1c; font-weight: 600; font-size: 14px; }
+    button { font: inherit; min-height: 44px; padding: 10px 16px; border: 0; border-radius: 8px; background: #0e7490; color: white; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <!-- Replacement card form -->
+  <h1>Replacement student card</h1>
+  <form>
+    <div class="field">
+      <label for="sn">Student number (required)</label>
+      <input id="sn" name="student">
+      <p class="error">Invalid</p>
+    </div>
+    <div class="field">
+      <label for="mod">Module code (required)</label>
+      <input id="mod" name="module">
+      <p class="error">Invalid</p>
+    </div>
+    <div class="field">
+      <label for="eir">Eircode (required)</label>
+      <input id="eir" name="eircode" autocomplete="postal-code">
+      <p class="error">Invalid</p>
+    </div>
+    <div class="field">
+      <label for="em">College email</label>
+      <input id="em" name="email" type="email" autocomplete="email">
+      <p class="error">Invalid</p>
+    </div>
+    <button type="submit">Order card</button>
+  </form>
+</body>
+</html>

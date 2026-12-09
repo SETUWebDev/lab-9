@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Fishing boats in a harbour">
+  <rect width="1200" height="800" fill="#bae6fd"/>
+  <rect y="430" width="1200" height="370" fill="#0369a1"/>
+  <path d="M0 430 L0 300 L160 260 L300 300 L420 250 L560 300 L560 430Z" fill="#475569"/>
+  <g><path d="M200 520 L480 520 L440 590 L240 590Z" fill="#e11d48"/><rect x="330" y="380" width="8" height="140" fill="#0f172a"/><path d="M338 390 L420 500 L338 500Z" fill="#f8fafc"/></g>
+  <g><path d="M640 560 L960 560 L910 640 L690 640Z" fill="#f59e0b"/><rect x="790" y="400" width="8" height="160" fill="#0f172a"/><path d="M798 410 L890 540 L798 540Z" fill="#f8fafc"/></g>
+  <g fill="#e0f2fe" opacity=".6"><rect x="120" y="680" width="200" height="6" rx="3"/><rect x="700" y="720" width="260" height="6" rx="3"/></g>
+</svg>
